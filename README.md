@@ -52,7 +52,7 @@ No subscription is ever required to use what you bought. Updates ship as replace
 
 ## This repo is the free taste
 
-This repository is the store window: what LemDots is, how it proved itself, and how the pieces fit. The paid product — the verified LemDots package (43 files, scrubbed and re-scanned clean of all client data) — ships as the asset on the **v0.1.0 Release**.
+This repository is the store window: what LemDots is, how it proved itself, and how the pieces fit. This repo is the free taste only. The full LemDots Core package ($49.00 one-time) sells on Gumroad, and the link will be added here when the listing is live.
 
 Questions, setup, or the care plan: **desk@lemdev.com** · More from the publisher: [LemDev.com](https://lemdev.com)
 
